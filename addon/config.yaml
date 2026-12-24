@@ -1,0 +1,25 @@
+name: Oneto3D HA PDF API
+version: "0.1.0"
+slug: oneto3d_ha_pdf_api
+description: Home-side FastAPI that turns Oneto3D packing slips, shipping labels, and quotations into PDFs. Chromium stays on the LAN; only this API is on Cloudflare.
+url: https://github.com/natanon04/oneto3d-ha-pdf-api
+arch:
+  - aarch64
+  - amd64
+startup: application
+boot: auto
+host_network: true
+ports:
+  8020/tcp: 8020
+ports_description:
+  8020/tcp: FastAPI REST and Swagger /docs. Point Cloudflare Tunnel here only.
+options:
+  pdf_render_secret: ""
+  ha_mode: live
+  ha_enable_docs: true
+  gotenberg_url: "http://127.0.0.1:3000"
+schema:
+  pdf_render_secret: password
+  ha_mode: list(live|mock)
+  ha_enable_docs: bool
+  gotenberg_url: str

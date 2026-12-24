@@ -1,0 +1,8 @@
+# Changelog
+
+## 0.1.0
+
+- FastAPI `POST /v1/html-to-pdf` with `pdf_render_secret`
+- Swagger at `/docs`
+- Companion Gotenberg add-on on localhost:3000
+- Host port 8020 so it does not collide with Tracking API on 8010
