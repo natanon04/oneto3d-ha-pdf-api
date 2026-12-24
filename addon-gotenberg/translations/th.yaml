@@ -1,0 +1,9 @@
+configuration:
+  log_level:
+    name: ระดับล็อก
+    description: ล็อก Chromium และ API ใช้ debug เฉพาะตอนไล่ PDF ที่พัง
+  api_timeout:
+    name: หมดเวลาต่องาน
+    description: เวลารอต่อหนึ่งใบ เช่น 30s หรือ 45s
+network:
+  3000/tcp: HTTP ของ Gotenberg (ห้ามเปิด Cloudflare ไปพอร์ตนี้)

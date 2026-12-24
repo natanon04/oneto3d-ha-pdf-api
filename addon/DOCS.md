@@ -2,6 +2,8 @@
 
 เพิ่ม Git URL `https://github.com/natanon04/oneto3d-ha-pdf-api.git` ใน **Settings → Add-ons → Add-on Store → ⋮ → Repositories** แล้วติดตั้ง **Oneto3D HA PDF API** และ **Oneto3D Gotenberg**
 
+กด **Install** แล้วเปิดแท็บ **Configuration** เพื่อใส่ `pdf_render_secret` เปิด Swagger และที่อยู่ Gotenberg หน้า Store ยังไม่มีฟอร์มนี้
+
 กด **Update** เมื่อมีรุ่นใหม่ ห้าม Uninstall แล้วติดตั้งใหม่ ค่า `pdf_render_secret` จะอยู่ถ้าไม่เปลี่ยน slug `oneto3d_ha_pdf_api`
 
 ## Cloudflare Tunnel

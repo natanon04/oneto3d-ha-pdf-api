@@ -1,5 +1,5 @@
 name: Oneto3D HA PDF API
-version: "0.1.0"
+version: "0.1.1"
 slug: oneto3d_ha_pdf_api
 description: Home-side FastAPI that turns Oneto3D packing slips, shipping labels, and quotations into PDFs. Chromium stays on the LAN; only this API is on Cloudflare.
 url: https://github.com/natanon04/oneto3d-ha-pdf-api

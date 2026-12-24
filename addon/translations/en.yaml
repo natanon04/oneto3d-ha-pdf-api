@@ -1,0 +1,15 @@
+configuration:
+  pdf_render_secret:
+    name: PDF render secret
+    description: Bearer token that admin.oneto3d.com and app.oneto3d.com send. Different from the Tracking API key (ha_api_key).
+  ha_mode:
+    name: Mode
+    description: live sends HTML to Gotenberg. mock returns a tiny PDF without Chromium.
+  ha_enable_docs:
+    name: Enable Swagger
+    description: Open FastAPI docs at /docs on port 8020.
+  gotenberg_url:
+    name: Gotenberg URL
+    description: Usually http://127.0.0.1:3000 after the Oneto3D Gotenberg add-on is running.
+network:
+  8020/tcp: FastAPI REST and Swagger (Cloudflare Tunnel this port only)

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Configuration UI for both add-ons (PDF API secret/docs URL, Gotenberg log level and timeout)
+- Thai and English field labels
+
 ## 0.1.0
 
 - FastAPI `POST /v1/html-to-pdf` with `pdf_render_secret`

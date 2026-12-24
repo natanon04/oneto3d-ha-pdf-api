@@ -1,0 +1,9 @@
+configuration:
+  log_level:
+    name: Log level
+    description: Chromium and API logs. Use debug only while diagnosing a failed PDF.
+  api_timeout:
+    name: API timeout
+    description: How long Gotenberg waits for one HTML-to-PDF job, for example 30s or 45s.
+network:
+  3000/tcp: Gotenberg HTTP (do not Cloudflare-tunnel this port)

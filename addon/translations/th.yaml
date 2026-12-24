@@ -1,0 +1,15 @@
+configuration:
+  pdf_render_secret:
+    name: คีย์แปลง PDF
+    description: Bearer ที่ admin และแอปส่งมา คนละค่ากับ ha_api_key ของ Tracking API
+  ha_mode:
+    name: โหมด
+    description: live ส่ง HTML เข้า Gotenberg mock คืน PDF จำลองโดยไม่ใช้ Chromium
+  ha_enable_docs:
+    name: เปิด Swagger
+    description: เปิด /docs ที่พอร์ต 8020
+  gotenberg_url:
+    name: ที่อยู่ Gotenberg
+    description: ตามปกติ http://127.0.0.1:3000 หลังสตาร์ท add-on Oneto3D Gotenberg
+network:
+  8020/tcp: FastAPI และ Swagger (เปิด Cloudflare เฉพาะพอร์ตนี้)

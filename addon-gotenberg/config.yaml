@@ -1,5 +1,5 @@
 name: Oneto3D Gotenberg
-version: "8.0.0"
+version: "8.0.1"
 slug: oneto3d_gotenberg
 description: Internal Chromium HTML-to-PDF for the Oneto3D HA PDF API. Do not expose this port on Cloudflare Tunnel.
 url: https://github.com/natanon04/oneto3d-ha-pdf-api
@@ -14,5 +14,9 @@ ports:
   3000/tcp: 3000
 ports_description:
   3000/tcp: Gotenberg HTTP on the Home Assistant host. Keep off Cloudflare. FastAPI calls http://127.0.0.1:3000
-options: {}
-schema: {}
+options:
+  log_level: info
+  api_timeout: 30s
+schema:
+  log_level: list(debug|info|warn|error)
+  api_timeout: str
