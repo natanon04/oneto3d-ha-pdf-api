@@ -1,5 +1,9 @@
 # Changelog
 
+## 8.0.2 / 0.1.2
+
+- Gotenberg start script reads `/data/options.json` as root then drops to `gotenberg` (fixes `jq: Permission denied`)
+
 ## 0.1.1
 
 - Configuration UI for both add-ons (PDF API secret/docs URL, Gotenberg log level and timeout)
