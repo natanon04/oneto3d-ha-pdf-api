@@ -1,5 +1,5 @@
 name: Oneto3D Gotenberg
-version: "8.0.2"
+version: "8.0.3"
 slug: oneto3d_gotenberg
 description: Internal Chromium HTML-to-PDF for the Oneto3D HA PDF API. Do not expose this port on Cloudflare Tunnel.
 url: https://github.com/natanon04/oneto3d-ha-pdf-api

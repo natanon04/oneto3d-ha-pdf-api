@@ -1,5 +1,9 @@
 # Changelog
 
+## 8.0.3
+
+- Gotenberg `--log-level` stays lowercase (`info` not `INFO`); ignore unreadable options instead of crashing
+
 ## 8.0.2 / 0.1.2
 
 - Gotenberg start script reads `/data/options.json` as root then drops to `gotenberg` (fixes `jq: Permission denied`)
